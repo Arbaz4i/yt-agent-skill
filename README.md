@@ -1,4 +1,4 @@
-# Creator Ops — Claude YouTube Skill Pack
+# Youtube — Claude Skill Pack
 
 A practical, local-first pack of **11 Claude skills** for planning and running a YouTube channel. MIT licensed. No account connection, signup, API key, analytics login, telemetry, or paid dependency is required.
 
